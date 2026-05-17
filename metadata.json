@@ -1,0 +1,6 @@
+{
+  "name": "AI Personal Color Consultant",
+  "description": "Professional personal color analysis using AI based on your photo. Get your season, sub-type, and color recommendations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

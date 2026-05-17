@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans KR", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-bg-main: #FCFAF7;
+  --color-accent: #92A8D1;
+  --color-text-main: #2D2D2D;
+  --color-text-sub: #6D6D6D;
+  --color-border-custom: #E5E1DA;
+  --color-sidebar: #F5F1EB;
+}
